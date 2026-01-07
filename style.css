@@ -22,14 +22,51 @@ body {
 
 header {
     grid-column: 1 / -1;
-    background: #e8e8e8;
-    padding: 40px 40px 30px;
+    padding: 20px;
     /* text-align: center; */
     display: flex;
     flex-direction: column;
     align-items: center;
     position: relative;
     overflow: hidden;
+    /* border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+        0 8px 32px 0 rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 0 0 rgba(255, 255, 255, 0.2); */
+}
+.header-wrapper {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.2) 0%,
+        rgba(255, 255, 255, 0.1) 100%
+    );
+    backdrop-filter: blur(5px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(0.25);
+   width: fit-content;
+   padding: 40px 40px 30px;
+   border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+   border-radius: 25px;
+   box-shadow: 
+       0 8px 32px 0 rgba(0, 0, 0, 0.1),
+       inset 0 1px 0 0 rgba(255, 255, 255, 0.4),
+       inset 0 -1px 0 0 rgba(255, 255, 255, 0.2);
+
+}
+.header-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.5),
+        transparent
+    );
+    z-index: 2;
 }
 
 header .banner {
@@ -47,11 +84,12 @@ header *:not(.banner) {
 
 .profile-pic {
     width: 120px;
-    height: 120px;
-    border-radius: 50%;
+    height: 150px;
+    border-radius: 25px;
     background: #999;
     margin: 0 auto 20px;
     overflow: hidden;
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.1);
 }
 
 .profile-pic img {
