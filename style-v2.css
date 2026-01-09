@@ -171,42 +171,40 @@ h1 {
 .left-column {
     padding: 20px 25px;
     padding-right: 15px;
+    /* padding-top: calc(280px + 2rem); */
 }
 
 .right-column {
     padding: 20px 25px;
     padding-left: 15px;
+    /* padding-top: calc(280px + 2rem); */
 }
 
 .top-spacer {
-    height: calc(50vh - 350px);
-    min-height: 100px;
-    max-height: 200px;
+    height: 0;
 }
 
 .bottom-spacer {
-    height: calc(50vh - 350px);
-    min-height: 100px;
-    max-height: 200px;
+    height: 0;
 }
 
-/* Définition du squircle avec clip-path - positionné par-dessus */
+/* Portfolio positionné en haut au centre */
 .portfolio-center {
     position: absolute;
     left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    top: 0;
+    transform: translateX(-50%);
     width: 280px;
     height: 280px;
     z-index: 10;
     pointer-events: none;
-    /* clip-path: polygon(0% 15%, 0% 5%, 5% 0%, 15% 0%, 85% 0%, 95% 0%, 100% 5%, 100% 15%, 100% 85%, 100% 95%, 95% 100%, 85% 100%, 15% 100%, 5% 100%, 0% 95%, 0% 85%); */
     background: white;
     padding: 0px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 25px;
+    border-radius: 50%;
+    margin-top: 2rem;
 }
 
 .portfolio-section {
@@ -222,31 +220,28 @@ h1 {
     margin-top: 15px;
 }
 
-/* Shape-outside pour les colonnes - technique "faux-centred" */
-/* Élément flottant dans la colonne gauche qui représente la moitié droite du squircle */
+/* Shape-outside pour les colonnes - technique circulaire comme dans l'exemple magazine */
+/* Élément flottant dans la colonne gauche qui représente la moitié droite du cercle */
 .shape-left {
     float: right;
     width: 140px;
     height: 280px;
-    shape-outside: polygon(
-        0% 15%, 0% 5%, 5% 0%, 15% 0%,
-        85% 0%, 95% 0%, 100% 5%, 100% 15%,
-        100% 85%, 100% 95%, 95% 100%, 85% 100%,
-        15% 100%, 5% 100%, 0% 95%, 0% 85%
-    );
-    shape-margin: 10px;
-    margin-right: -140px;
+    shape-outside: circle(50% at 50% 55%);
+    shape-margin: 13px;
+    /* margin-left: -140px; */
+    /* margin-top: calc(-280px - 2rem); */
     visibility: hidden;
 }
 
-/* Élément flottant dans la colonne droite qui représente la moitié gauche du squircle */
+/* Élément flottant dans la colonne droite qui représente la moitié gauche du cercle */
 .shape-right {
     float: left;
     width: 140px;
     height: 280px;
-    shape-outside: circle(70% at 0% 89%);
-    /* shape-margin: 10px; */
+    shape-outside: circle(50% at 50% 55%);
+    shape-margin: 13px;
     /* margin-left: -140px; */
+    /* margin-top: calc(-280px - 2rem); */
     visibility: hidden;
 }
 
@@ -261,10 +256,18 @@ h2 {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    background: #f5f5f5;
+    /* background: #f5f5f5; */
+    /* border-bottom: 1px solid #4bccff; */
     padding: 5px 10px;
 }
-
+h2:has(+hr){
+    margin-bottom: 0;
+}
+hr{
+    border: 1px solid #4bccff;
+    width: 25%;
+    margin: 15px auto;
+}
 .portfolio-section h2 {
     color: #064962;
     font-size: 1.1em;
@@ -303,7 +306,7 @@ h3 {
 }
 
 .company {
-    color: #333;
+    color: #888;
     font-size: 0.9em;
     font-weight: 600;
     margin-bottom: 8px;
