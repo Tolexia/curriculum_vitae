@@ -1,0 +1,38 @@
+:root{
+    /* CSS HEX */
+    --deep-twilight: #03045eff;
+    --french-blue: #023e8aff;
+    --bright-teal-blue: #0077b6ff;
+    --blue-green: #0096c7ff;
+    --turquoise-surf: #00b4d8ff;
+    --sky-aqua: #48cae4ff;
+    --frosted-blue: #90e0efff;
+    --frosted-blue-2: #ade8f4ff;
+    --light-cyan: #caf0f8ff;
+
+    /* CSS HSL */
+    --deep-twilight: hsla(239, 94%, 19%, 1);
+    --french-blue: hsla(214, 97%, 27%, 1);
+    --bright-teal-blue: hsla(201, 100%, 36%, 1);
+    --blue-green: hsla(195, 100%, 39%, 1);
+    --turquoise-surf: hsla(190, 100%, 42%, 1);
+    --sky-aqua: hsla(190, 74%, 59%, 1);
+    --frosted-blue: hsla(189, 75%, 75%, 1);
+    --frosted-blue-2: hsla(190, 76%, 82%, 1);
+    --light-cyan: hsla(190, 77%, 88%, 1);
+}
+
+/* CSS Variables generated from Kigen.design */
+:root {
+    --dodger-blue-50: #ebf1ff;
+    --dodger-blue-100: #cdddfe;
+    --dodger-blue-200: #9abffd;
+    --dodger-blue-300: #62a6fc;
+    --dodger-blue-400: #1a8ef0;
+    --dodger-blue-500: #167ed5;
+    --dodger-blue-600: #1068b2;
+    --dodger-blue-700: #0a508a;
+    --dodger-blue-800: #053762;
+    --dodger-blue-900: #021e3a;
+    --dodger-blue-950: #011125;
+  }

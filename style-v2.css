@@ -88,6 +88,7 @@ header .banner {
     left: 50%;
     transform: translateX(-50%);
     z-index: 0;
+    clip-path: ellipse(65% 100% at 50% 0%);
 }
 
 header *:not(.banner) {
@@ -166,18 +167,21 @@ h1 {
     min-height: calc(100vh - 300px);
     display: grid;
     grid-template-columns: 1fr 1fr;
+    /* text-align: justify; */
 }
 
 .left-column {
     padding: 20px 25px;
     padding-right: 15px;
     /* padding-top: calc(280px + 2rem); */
+    text-align: right;
 }
 
 .right-column {
     padding: 20px 25px;
     padding-left: 15px;
     /* padding-top: calc(280px + 2rem); */
+    text-align: left;
 }
 
 .top-spacer {
@@ -194,17 +198,17 @@ h1 {
     left: 50%;
     top: 0;
     transform: translateX(-50%);
-    width: 280px;
-    height: 280px;
     z-index: 10;
     pointer-events: none;
-    background: white;
+    background: #f4fbff;
     padding: 0px;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    margin-top: 2rem;
+    margin-top: 50px;
+    width: 270px;
+    height: 250px;
 }
 
 .portfolio-section {
@@ -216,8 +220,7 @@ h1 {
     justify-content: center;
     text-align: center;
     pointer-events: auto;
-    margin: auto;
-    margin-top: 15px;
+    margin-bottom: 0;
 }
 
 /* Shape-outside pour les colonnes - technique circulaire comme dans l'exemple magazine */
@@ -226,7 +229,7 @@ h1 {
     float: right;
     width: 140px;
     height: 280px;
-    shape-outside: circle(50% at 50% 55%);
+    shape-outside: circle(50% at 100% 55%);
     shape-margin: 13px;
     /* margin-left: -140px; */
     /* margin-top: calc(-280px - 2rem); */
@@ -238,7 +241,7 @@ h1 {
     float: left;
     width: 140px;
     height: 280px;
-    shape-outside: circle(50% at 50% 55%);
+    shape-outside: circle(50% at 0% 55%);
     shape-margin: 13px;
     /* margin-left: -140px; */
     /* margin-top: calc(-280px - 2rem); */
@@ -268,19 +271,27 @@ hr{
     width: 25%;
     margin: 15px auto;
 }
+.left-column hr {
+    margin-right: 0;
+}
+.right-column hr {
+    margin-left: 0;
+}
 .portfolio-section h2 {
-    color: #064962;
-    font-size: 1.1em;
-    margin-bottom: 10px;
+    /* color: #064962; */
+    font-size: 1.5em;
+    margin-bottom: 0px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
-    background: #ffffff;
-    padding: 5px 10px;
-    border-radius: 4px;
-
-    font-size: 0.95em;
-    margin-bottom: 8px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+    padding-top: 10px;
+}
+.creations h2 {
+    /* text-align: right; */
+}
+.experience-professional h2 {
+    /* text-align: right; */
 }
 
 .experience-item {
@@ -292,17 +303,16 @@ hr{
 }
 
 h3 {
-    color: #333;
+    color: #1c2539;
     font-size: 0.95em;
     font-weight: 600;
     margin-bottom: 3px;
 }
 
 .period {
-    font-size: 0.8em;
-    color: #666;
-    display: block;
-    margin-bottom: 5px;
+    font-size: 0.75em;
+    color: #6c6e7e;
+    display: inline-block;
 }
 
 .company {
@@ -318,7 +328,9 @@ h3 {
     margin-bottom: 5px;
     line-height: 1.2;
 }
-
+.left-column h4{
+    text-align: right;
+}
 .missions h4 {
     font-size: 0.85em;
     margin: 10px 0 8px;
@@ -389,7 +401,20 @@ li:before {
 .project-category {
     margin-bottom: 10px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #eee;
+    /* border-bottom: 1px solid #eee; */
+}
+
+.project-category h4{
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #333;
+    margin: 10px 0 6px;
+}
+
+.project-category p{
+    font-size: 0.8em;
+    color: #555;
+    line-height: 1.4;
 }
 
 .project-category:last-child {
@@ -409,8 +434,8 @@ li:before {
         top: auto;
         transform: none;
         margin: 20px auto;
-        width: 280px;
-        height: 280px;
+        /* width: 280px; */
+        /* height: 280px; */
     }
     
     .left-column, .right-column {
