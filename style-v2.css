@@ -13,7 +13,6 @@
 
 body {
     font-family: 'Arial', 'Helvetica', sans-serif;
-    line-height: 1.5;
     color: #333;
     background: #e8e8e8;
 }
@@ -35,15 +34,10 @@ header {
 }
 
 .header-wrapper {
-    background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.2) 0%,
-        rgba(255, 255, 255, 0.1) 100%
-    );
     backdrop-filter: blur(7px)  saturate(50%);
     -webkit-backdrop-filter:  blur(7px)  saturate(50%);
    width: fit-content;
-   padding: 20px ;
+   padding: 20px 50px ;
    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
    border-radius: 25px;
    box-shadow: 
@@ -128,7 +122,7 @@ h1 {
     margin-bottom: 20px;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
+    letter-spacing: 1px;
     text-align: center;
 }
 
@@ -167,29 +161,18 @@ h1 {
     min-height: calc(100vh - 300px);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    /* text-align: justify; */
 }
 
 .left-column {
     padding: 20px 25px;
     padding-right: 15px;
-    /* padding-top: calc(280px + 2rem); */
     text-align: right;
 }
 
 .right-column {
     padding: 20px 25px;
     padding-left: 15px;
-    /* padding-top: calc(280px + 2rem); */
     text-align: left;
-}
-
-.top-spacer {
-    height: 0;
-}
-
-.bottom-spacer {
-    height: 0;
 }
 
 /* Portfolio positionné en haut au centre */
@@ -230,21 +213,16 @@ h1 {
     width: 140px;
     height: 280px;
     shape-outside: circle(50% at 100% 55%);
-    shape-margin: 13px;
-    /* margin-left: -140px; */
-    /* margin-top: calc(-280px - 2rem); */
+    shape-margin: 23px;
     visibility: hidden;
 }
 
-/* Élément flottant dans la colonne droite qui représente la moitié gauche du cercle */
 .shape-right {
     float: left;
     width: 140px;
     height: 280px;
     shape-outside: circle(50% at 0% 55%);
-    shape-margin: 13px;
-    /* margin-left: -140px; */
-    /* margin-top: calc(-280px - 2rem); */
+    shape-margin: 23px;
     visibility: hidden;
 }
 
@@ -259,9 +237,7 @@ h2 {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    /* background: #f5f5f5; */
-    /* border-bottom: 1px solid #4bccff; */
-    padding: 5px 10px;
+    padding: 5px 0;
 }
 h2:has(+hr){
     margin-bottom: 0;
@@ -278,7 +254,6 @@ hr{
     margin-left: 0;
 }
 .portfolio-section h2 {
-    /* color: #064962; */
     font-size: 1.5em;
     margin-bottom: 0px;
     font-weight: 600;
@@ -287,54 +262,40 @@ hr{
     margin-top: 10px;
     padding-top: 10px;
 }
-.creations h2 {
-    /* text-align: right; */
-}
-.experience-professional h2 {
-    /* text-align: right; */
-}
+
 
 .experience-item {
     margin-bottom: 15px;
 }
 
-.experience-header {
-    margin-bottom: 5px;
-}
 
 h3 {
     color: #1c2539;
     font-size: 0.95em;
     font-weight: 600;
-    margin-bottom: 3px;
+    line-height: 1.4;
 }
 
 .period {
-    font-size: 0.75em;
-    color: #6c6e7e;
+    font-size: 11px;
+    font-style: italic;
+    color: #6c6e7ead;
     display: inline-block;
 }
 
 .company {
-    color: #888;
+    color: #8888889e;
     font-size: 0.9em;
-    font-weight: 600;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .experience-item p {
-    font-size: 0.85em;
+    font-size: 0.8em;
     color: #555;
-    margin-bottom: 5px;
-    line-height: 1.2;
+    line-height: 1.4;
 }
 .left-column h4{
     text-align: right;
-}
-.missions h4 {
-    font-size: 0.85em;
-    margin: 10px 0 8px;
-    font-weight: 600;
 }
 
 ul {
@@ -343,19 +304,11 @@ ul {
 }
 
 li {
-    padding: 3px 0 3px 15px;
+    padding: 3px 0;
     position: relative;
     font-size: 0.8em;
     color: #555;
     line-height: 1.4;
-}
-
-li:before {
-    content: "▸";
-    position: absolute;
-    left: 0;
-    color: #333;
-    font-size: 0.9em;
 }
 
 .skill-item {
@@ -373,6 +326,20 @@ li:before {
     line-height: 1.4;
 }
 
+.skills-list{
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-left: 15px;
+}
+.skills-list li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
 .qr-code {
     text-align: center;
     margin-top: 15px;
@@ -385,12 +352,11 @@ li:before {
 }
 
 .portfolio-link {
-    color: #00a8e8;
-    text-decoration: none;
+    color: #0250af;
+    text-decoration: underline;
     font-size: 0.75em;
     word-break: break-all;
     display: block;
-    margin-top: 8px;
     text-align: center;
 }
 
@@ -400,15 +366,14 @@ li:before {
 
 .project-category {
     margin-bottom: 10px;
-    padding-bottom: 8px;
-    /* border-bottom: 1px solid #eee; */
+    padding-bottom: 10px;
 }
 
 .project-category h4{
     font-size: 0.9em;
     font-weight: 600;
-    color: #333;
-    margin: 10px 0 6px;
+    color: #1c2539;
+    margin: 5px 0 .175em;
 }
 
 .project-category p{
@@ -423,9 +388,36 @@ li:before {
     margin-bottom: 0;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px) ,
+(orientation: portrait)
+{
     .content-wrapper {
+        display: flex;
         flex-direction: column;
+    }
+
+    h2{
+        padding-top: 10px;
+        text-align: center;
+    }
+    .left-column, .right-column {
+        text-align: justify;
+    }
+
+    .left-column h4 {
+        text-align: left;
+    }
+
+    .left-column hr{
+        margin-right: auto;
+    }
+    .right-column hr{
+        margin-left: auto;
+    }
+
+
+    .shape-left, .shape-right {
+       display: none;
     }
     
     .portfolio-center {
@@ -434,32 +426,24 @@ li:before {
         top: auto;
         transform: none;
         margin: 20px auto;
-        /* width: 280px; */
-        /* height: 280px; */
     }
     
     .left-column, .right-column {
         padding: 20px;
+    }
+
+    section{
+        margin-top: 25px;
     }
     
     .shape-left,
     .shape-right {
         display: none;
     }
-    
-    .top-spacer,
-    .bottom-spacer {
-        display: none;
-    }
-}
 
-@media print {
-    .content-wrapper {
-        display: flex;
+    .period{
+        font-size: 12px;
     }
     
-    .portfolio-center {
-        position: absolute;
-    }
 }
 
