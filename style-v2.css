@@ -358,6 +358,7 @@ li {
     word-break: break-all;
     display: block;
     text-align: center;
+    margin: 2px auto;
 }
 
 .creative-projects {
