@@ -285,6 +285,13 @@ li:before {
     border-bottom: 1px solid #eee;
 }
 
+.project-category h4 {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: #333;
+    margin: 10px 0 6px;
+}
+
 .project-category:last-child {
     border-bottom: none;
     padding-bottom: 0;
@@ -299,6 +306,76 @@ li:before {
     .left-column, .right-column {
         padding: 20px;
     }
+}
+
+.profile-section {
+    grid-column: 1 / -1;
+    padding: 0 25px 8px;
+}
+
+.profile-section p {
+    font-size: 0.85em;
+    color: #555;
+    line-height: 1.45;
+    text-align: justify;
+}
+
+.subtitle-long {
+    font-size: 0.82em;
+    letter-spacing: 0.3px;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.35;
+}
+
+.experience-context {
+    font-size: 0.85em;
+    color: #555;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.experience-item .subsection-title {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #333;
+    margin: 8px 0 4px;
+    line-height: 1.3;
+}
+
+.project-category .stack {
+    font-size: 0.75em;
+    color: #00a8e8;
+    font-weight: 600;
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+.project-category p {
+    font-size: 0.8em;
+    color: #555;
+    line-height: 1.4;
+}
+
+.formation-item {
+    margin-bottom: 10px;
+}
+
+.formation-item h3 {
+    margin-bottom: 2px;
+}
+
+.formation-item p {
+    font-size: 0.8em;
+    color: #555;
+    line-height: 1.4;
+}
+
+.lang-item {
+    font-size: 0.85em;
+    color: #555;
+    margin-bottom: 4px;
 }
 
 @media print {
