@@ -94,16 +94,14 @@
                 </ul>
             </section>
 
-            <section class="js-formation">
-                <h2>Formation &amp; langues</h2>
+            <section>
+                <h2>Formation</h2>
                 <div class="formation-item">
                     <span class="period">2020 – 2021</span>
                     <h3>Titre professionnel niveau III</h3>
                     <div class="company">Wild Code School</div>
                     <p>Développeur web et mobile — spécialité PHP / Symfony</p>
                 </div>
-                <p class="lang-item">Français — Langue maternelle</p>
-                <p class="lang-item">Anglais — Intermédiaire (conversationnel)</p>
             </section>
         </div>
 
@@ -124,9 +122,9 @@
                     </div>
 
                     <div class="project-category">
-                        <h4>Echoes of the Wild — Jeu d’exploration procédural</h4>
-                        <p class="stack">React · Three.js · GLSL · GSAP · Rapier</p>
-                        <p>Génération procédurale de terrain, rendu 3D temps réel, shaders et simulation physique.</p>
+                        <h4>Three.js Lighting Editor</h4>
+                        <p class="stack">JavaScript · Three.js · HTML · CSS</p>
+                        <p>Éditeur en ligne de lumières Three.js : types de lumières, paramètres ajustables, gizmos de déplacement et retour visuel immédiat — un outil pour ne plus recoder le même setup à chaque projet.</p>
                     </div>
                 </div>
             </section>
@@ -158,31 +156,13 @@
                     <p>Three.js · WebGL · GLSL · GSAP · Rapier</p>
                 </div>
             </section>
+
+            <section>
+                <h2>Langues</h2>
+                <p class="lang-item">Français — Langue maternelle</p>
+                <p class="lang-item">Anglais — Intermédiaire (conversationnel)</p>
+            </section>
         </div>
     </div>
-    <script>
-        (function () {
-            var formation = document.querySelector('.js-formation');
-            var left = document.querySelector('.left-column');
-            var right = document.querySelector('.right-column');
-            if (!formation || !left || !right) return;
-
-            function placeFormation() {
-                formation.style.display = 'none';
-                var leftHeight = left.offsetHeight;
-                var rightHeight = right.offsetHeight;
-                formation.style.display = '';
-                if (rightHeight < leftHeight) {
-                    right.appendChild(formation);
-                } else {
-                    left.appendChild(formation);
-                }
-            }
-
-            placeFormation();
-            window.addEventListener('resize', placeFormation);
-            window.addEventListener('beforeprint', placeFormation);
-        })();
-    </script>
 </body>
 </html>

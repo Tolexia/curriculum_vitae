@@ -391,7 +391,8 @@ li:before {
 }
 
 .lead-dev header {
-    padding: 12px 16px 10px;
+    padding: 12px 16px 20px;
+    margin-bottom: 8px;
 }
 
 .lead-dev .header-wrapper {
@@ -428,7 +429,8 @@ li:before {
 }
 
 .lead-dev .profile-section {
-    padding: 0 16px 2px;
+    padding: 12px 16px 8px;
+    margin-bottom: 10px;
 }
 
 .lead-dev .profile-section p {
@@ -438,11 +440,11 @@ li:before {
 
 .lead-dev .left-column,
 .lead-dev .right-column {
-    padding: 6px 16px 12px;
+    padding: 8px 16px 16px;
 }
 
 .lead-dev section {
-    margin-bottom: 8px;
+    margin-bottom: 16px;
 }
 
 .lead-dev h2 {
