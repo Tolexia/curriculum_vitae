@@ -57,58 +57,6 @@
 
         <div class="left-column">
             <section>
-                <h2>Compétences techniques</h2>
-                <div class="skill-item">
-                    <h3>Frontend</h3>
-                    <p>React · Next.js · TypeScript · JavaScript · Tailwind CSS</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Backend</h3>
-                    <p>PHP · Node.js · API REST · Prisma · Zend Framework</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Bases de données</h3>
-                    <p>MySQL · PostgreSQL · Supabase · Firebase</p>
-                </div>
-                <div class="skill-item">
-                    <h3>DevOps / Cloud</h3>
-                    <p>Git · GitHub · CI/CD · Vercel · Docker · Azure · AWS</p>
-                </div>
-                <div class="skill-item">
-                    <h3>IA</h3>
-                    <p>IA générative · GPT · Fine-tuning · Prompt engineering · APIs IA</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Creative Coding / 3D</h3>
-                    <p>Three.js · WebGL · GLSL · GSAP · Rapier</p>
-                </div>
-            </section>
-
-            <section>
-                <h2>Leadership &amp; méthode</h2>
-                <ul>
-                    <li>Autonomie dans la conception et la réalisation de projets.</li>
-                    <li>Force de proposition sur les choix techniques et les méthodes de travail.</li>
-                    <li>Traduction des besoins métier en solutions techniques.</li>
-                    <li>Veille technologique, pédagogie et partage de connaissances.</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>Formation &amp; langues</h2>
-                <div class="formation-item">
-                    <span class="period">2020 – 2021</span>
-                    <h3>Titre professionnel niveau III</h3>
-                    <div class="company">Wild Code School</div>
-                    <p>Développeur web et mobile — spécialité PHP / Symfony</p>
-                </div>
-                <p class="lang-item">Français — Langue maternelle</p>
-                <p class="lang-item">Anglais — Intermédiaire (conversationnel)</p>
-            </section>
-        </div>
-
-        <div class="right-column">
-            <section>
                 <h2>Expérience professionnelle</h2>
 
                 <div class="experience-item">
@@ -137,6 +85,30 @@
             </section>
 
             <section>
+                <h2>Leadership &amp; méthode</h2>
+                <ul>
+                    <li>Autonomie dans la conception et la réalisation de projets.</li>
+                    <li>Force de proposition sur les choix techniques et les méthodes de travail.</li>
+                    <li>Traduction des besoins métier en solutions techniques.</li>
+                    <li>Veille technologique, pédagogie et partage de connaissances.</li>
+                </ul>
+            </section>
+
+            <section class="js-formation">
+                <h2>Formation &amp; langues</h2>
+                <div class="formation-item">
+                    <span class="period">2020 – 2021</span>
+                    <h3>Titre professionnel niveau III</h3>
+                    <div class="company">Wild Code School</div>
+                    <p>Développeur web et mobile — spécialité PHP / Symfony</p>
+                </div>
+                <p class="lang-item">Français — Langue maternelle</p>
+                <p class="lang-item">Anglais — Intermédiaire (conversationnel)</p>
+            </section>
+        </div>
+
+        <div class="right-column">
+            <section>
                 <h2>Projets personnels</h2>
                 <div class="creative-projects">
                     <div class="project-category">
@@ -158,7 +130,59 @@
                     </div>
                 </div>
             </section>
+
+            <section>
+                <h2>Compétences techniques</h2>
+                <div class="skill-item">
+                    <h3>Frontend</h3>
+                    <p>React · Next.js · TypeScript · JavaScript · Tailwind CSS</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Backend</h3>
+                    <p>PHP · Node.js · API REST · Prisma · Zend Framework</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Bases de données</h3>
+                    <p>MySQL · PostgreSQL · Supabase · Firebase</p>
+                </div>
+                <div class="skill-item">
+                    <h3>DevOps / Cloud</h3>
+                    <p>Git · GitHub · CI/CD · Vercel · Docker · Azure · AWS</p>
+                </div>
+                <div class="skill-item">
+                    <h3>IA</h3>
+                    <p>IA générative · GPT · Fine-tuning · Prompt engineering · APIs IA</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Creative Coding / 3D</h3>
+                    <p>Three.js · WebGL · GLSL · GSAP · Rapier</p>
+                </div>
+            </section>
         </div>
     </div>
+    <script>
+        (function () {
+            var formation = document.querySelector('.js-formation');
+            var left = document.querySelector('.left-column');
+            var right = document.querySelector('.right-column');
+            if (!formation || !left || !right) return;
+
+            function placeFormation() {
+                formation.style.display = 'none';
+                var leftHeight = left.offsetHeight;
+                var rightHeight = right.offsetHeight;
+                formation.style.display = '';
+                if (rightHeight < leftHeight) {
+                    right.appendChild(formation);
+                } else {
+                    left.appendChild(formation);
+                }
+            }
+
+            placeFormation();
+            window.addEventListener('resize', placeFormation);
+            window.addEventListener('beforeprint', placeFormation);
+        })();
+    </script>
 </body>
 </html>

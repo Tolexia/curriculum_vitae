@@ -387,6 +387,7 @@ li:before {
 /* Compact one-page layout for the lead-dev variant */
 .lead-dev .container {
     min-height: 0;
+    align-items: start;
 }
 
 .lead-dev header {
@@ -548,5 +549,7 @@ li:before {
         max-width: none;
         width: 210mm;
         min-height: auto;
+        align-items: start;
+        grid-template-columns: 1fr 1fr;
     }
 }
